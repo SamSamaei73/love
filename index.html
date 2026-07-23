@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#ffcf4a" />
+    <title>A Very Important Question</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="page-shell" id="pageShell">
+      <div class="sunburst" aria-hidden="true"></div>
+      <section class="question-card" aria-live="polite">
+        <div class="topline">
+          <span class="tiny-label" id="timeLabel">A tiny question</span>
+          <span class="heart-mark" aria-hidden="true">♥</span>
+        </div>
+
+        <div class="face-wrap">
+          <div class="sleep-pillow" aria-hidden="true"></div>
+          <div class="face" id="face" aria-label="A happy watching face" role="img">
+            <div class="sleep-hat" aria-hidden="true"><span></span></div>
+            <div class="ear ear-left"></div>
+            <div class="ear ear-right"></div>
+            <div class="eye eye-left"><span></span></div>
+            <div class="eye eye-right"><span></span></div>
+            <div class="blush blush-left"></div>
+            <div class="blush blush-right"></div>
+            <div class="mouth" id="mouth"></div>
+            <span class="reaction-mark" id="reactionMark" aria-hidden="true">👀</span>
+          </div>
+          <span class="face-caption" id="faceCaption">I am watching you...</span>
+        </div>
+
+        <div class="question-area">
+          <p class="eyebrow">Please answer honestly</p>
+          <h1 id="question">Do you love me?</h1>
+          <p class="subtext" id="subtext">There is absolutely no pressure. Probably.</p>
+        </div>
+
+        <div class="actions" id="actions">
+          <button class="answer-button yes-button" id="yesButton" type="button">YES! <span aria-hidden="true">💖</span></button>
+          <button class="answer-button no-button" id="noButton" type="button">No <span aria-hidden="true">🙈</span></button>
+        </div>
+
+        <p class="tiny-note" id="tinyNote">Choose wisely, sweetheart.</p>
+
+        <form class="love-form" id="loveForm" hidden>
+          <label for="loveCount">How many loves do you send back?</label>
+          <div class="love-input-row">
+            <input id="loveCount" name="loveCount" type="number" min="1" max="1000000" inputmode="numeric" placeholder="100" required />
+            <button class="send-button" type="submit">Send <span aria-hidden="true">💌</span></button>
+          </div>
+          <p class="form-message" id="formMessage" role="status"></p>
+        </form>
+
+        <button class="rest-button" id="restButton" type="button" hidden>Time to rest <span aria-hidden="true">🌙</span></button>
+      </section>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>

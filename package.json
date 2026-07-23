@@ -1,0 +1,12 @@
+{
+  "name": "love-question-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A playful love question site with response tracking.",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
